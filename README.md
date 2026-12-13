@@ -150,6 +150,6 @@ Weitere Einstellungen (Entprellung beim Regeln, Einschwingzeit, Token-Lebensdaue
 
 ## Lizenz
 
-[MIT](LICENSE), © 2026 `<LeiDom>`
+[MIT](LICENSE), © 2026 `<mrleut>`
 
 Shelly, Fronius, Bitmain/Antminer und Braiins OS+ sind Marken ihrer jeweiligen Inhaber. Dieses Projekt steht in keiner Verbindung zu diesen Firmen.
