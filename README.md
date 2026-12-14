@@ -1,6 +1,6 @@
 # PV-Miner-Steuerung für Shelly Pro 1PM
 
-Shelly-Skript, das einen Bitcoin-Miner (Antminer S19 Pro mit Braiins OS+) mit **Photovoltaik-Überschuss** betreibt. Es liest die Netzeinspeisung vom Fronius-Wechselrichter, schaltet den Miner über das Relais des Shelly Pro 1PM ein und aus und passt seine Leistung (Power-Target) laufend an den Überschuss an.
+Shelly-Skript (mit KI-Unterstützung erstellt), das einen Bitcoin-Miner (Antminer S19 Pro mit Braiins OS+) mit **Photovoltaik-Überschuss** betreibt. Es liest die Netzeinspeisung vom Fronius-Wechselrichter, schaltet den Miner über das Relais des Shelly Pro 1PM ein und aus und passt seine Leistung (Power-Target) laufend an den Überschuss an.
 
 > **English summary:** mJS script for a Shelly Pro 1PM that runs an Antminer S19 Pro (Braiins OS+) on PV surplus read from a Fronius inverter (Solar API). It switches the relay, scales the miner's power target (1200–3000 W by default) and shuts the miner down softly (pause, cool-down, relay off). Code comments and log messages are in German. Use at your own risk.
 
