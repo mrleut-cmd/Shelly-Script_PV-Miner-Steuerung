@@ -65,7 +65,7 @@ Die Skript-Konsole zeigt alle 10 s eine Zeile mit Zustand, Ziel, PV-Leistung, Ei
 
 ## Konfiguration
 
-Alle Einstellungen stehen im Block `CONFIG` am Anfang des Skripts. Die wichtigsten (Standardwerte für einen S19 Pro an einem 16-A-Shelly):
+Alle Einstellungen stehen im Block `CONFIG` am Anfang des Skripts. Die wichtigsten Standardwerte für einen S19 Pro an einem 16-A-Shelly:
 
 | Einstellung | Standard | Bedeutung |
 |---|---|---|
@@ -108,7 +108,7 @@ Weitere Einstellungen (Entprellung beim Regeln, Einschwingzeit, Token-Lebensdaue
 
 ## Statusseite
 
-`http://<Shelly-IP>/script/<Script-ID>/status` liefert den aktuellen Zustand als JSON. Die Script-ID steht in der Startmeldung in der Skript-Konsole. Beispiel (Werte frei erfunden):
+`http://<Shelly-IP>/script/<Script-ID>/status` liefert den aktuellen Zustand als JSON. Die Script-ID steht in der Startmeldung in der Skript-Konsole. (Beispielwerte frei erfunden):
 
 ```json
 {
