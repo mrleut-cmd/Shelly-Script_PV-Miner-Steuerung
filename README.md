@@ -25,8 +25,8 @@ Regelgröße ist ausschließlich `P_Grid` am Zähler. Batteriespeicher, Wallbox 
 | Komponente | Anforderung | Getestet mit |
 |---|---|---|
 | Shelly Pro 1PM | Gen2-Firmware mit Skript-Unterstützung; der Miner hängt am Relais | `<Firmware 2.2.0>` |
-| Fronius-Wechselrichter | Solar API v1 erreichbar und **Smart Meter** am Netzanschlusspunkt (ohne Zähler liefert die API kein `P_Grid`) | Fronius Symo, `<Firmware >` |
-| Miner | Braiins OS+ mit REST-API | Antminer S19 Pro, `<Braiins-OS+-Version >` |
+| Fronius-Wechselrichter | Solar API v1 erreichbar und **Smart Meter** am Netzanschlusspunkt (ohne Zähler liefert die API kein `P_Grid`) | Fronius Symo, `<Firmware-Version 3.34.1-7>` |
+| Miner | Braiins OS+ mit REST-API | Antminer S19 Pro, `<Braiins-OS+-Version 2026-07-07-0-c5a2978a-26.07-plus>` |
 | Netzwerk | Feste IP-Adressen (z. B. DHCP-Reservierung) für Fronius, Miner und Shelly | – |
 
 ## Installation
